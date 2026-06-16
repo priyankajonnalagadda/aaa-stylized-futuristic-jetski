@@ -1,0 +1,1 @@
+Primary palette: matte dark gray, cyan emissive trims, orange highlights.

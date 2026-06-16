@@ -1,0 +1,1 @@
+Use Apply Transform and triangulate meshes for Unity export.
